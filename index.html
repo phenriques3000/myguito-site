@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyGuito: os teus investimentos, no teu servidor</title>
+<meta name="description" content="Aplicação pessoal para acompanhar ações, ETF, cripto e dividendos, com rentabilidade real e simulação do IRS. Corre no teu servidor.">
+<meta property="og:title" content="MyGuito">
+<meta property="og:description" content="Os teus investimentos, no teu servidor. Rentabilidade real e simulação do IRS.">
+<meta name="theme-color" content="#070a14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="#"><img src="favicon.svg" width="30" height="30" alt="">MyGuito</a>
+<nav aria-label="Secções"><a href="#funcionalidades">Funcionalidades</a><a href="#ecras">Ecrãs</a><a href="#telemovel">Telemóvel</a><a href="#privacidade">Privacidade</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Auto-alojado · Feito para Portugal</p>
+<h1>Os teus investimentos,<br><span>no teu servidor.</span></h1>
+<p class="lead">O MyGuito substitui a folha de Excel: importa as transações, calcula a rentabilidade real e simula o IRS. Ações, ETF, cripto, dividendos e mercados privados.</p>
+<p class="cta"><a class="btn" href="#ecras">Ver a aplicação</a><a class="btn ghost" href="#funcionalidades">O que faz</a></p>
+<div class="stage"><div class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="img/pc-rentabilidade.webp" width="2040" height="1290" alt="Ecrã Rentabilidade do MyGuito" fetchpriority="high"></div></div>
+<p class="note">Todos os valores, operações e notícias nas imagens são inventados.</p>
+</div></section>
+<section id="funcionalidades"><div class="wrap">
+<p class="eyebrow">Funcionalidades</p><h2>Do extrato à decisão</h2>
+<div class="grid"><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><h3>Importar em vez de escrever</h3><p>Carregas o CSV da Trade Republic ou um CSV simples para outras corretoras, vês o resumo e confirmas. Repetir um período não duplica linhas, e os registos manuais parecidos são assinalados.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z"/><path d="M16 3.5A9 9 0 0 1 20.500 8H16V3.500Z"/></svg><h3>Posições ao detalhe</h3><p>Saldo, quantidades, custo médio e o peso de cada posição: ações, ETF, cripto e mercados privados no mesmo sítio.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg><h3>Rentabilidade real</h3><p>Junta o que já ganhaste ao valor atual do que tens, com cotações automáticas ou preços à mão. Mostra também o resultado depois de impostos.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 10h14M12 3 4 7h16l-8-4ZM6 10v8m4-8v8m4-8v8m4-8v8"/></svg><h3>Simulação do IRS</h3><p>Mais-valias por FIFO, dividendos e juros à taxa de 28%, ano a ano. Experimenta uma venda antes de a fazer e vê o efeito no imposto.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3 9.500 8.500 4 10l5.500 1.500L11 17l1.500-5.500L18 10l-5.500-1.500L11 3Zm8 12-.8 2.200-2.200.8 2.200.8.8 2.200.8-2.200 2.200-.8-2.200-.8L19 15Z"/></svg><h3>Assistente de IA</h3><p>Resume as notícias do que tens e levanta pontos a considerar. O modelo recebe nomes e percentagens, nunca euros nem contas. Não diz o que comprar ou vender.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4m-3 9v1m6-1v1M2 13v3m20-3v3"/></svg><h3>Conversa com a carteira</h3><p>Um servidor MCP liga agentes como o Claude: consultar, registar, importar e simular. Vem desligado, pede permissões e as alterações podem ser repostas.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Fechada por omissão</h3><p>Palavra-passe forte, segundo fator, bloqueio de tentativas falhadas e OAuth 2.1 para as aplicações que ligares.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><h3>Os dados são teus</h3><p>Corre em Docker no teu servidor. Uma cópia de segurança, cifrada se quiseres, leva tudo para outra instalação.</p></article><article class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><h3>Também no telemóvel</h3><p>Todos os ecrãs foram desenhados para caber no telemóvel, com a barra de navegação ao alcance do polegar.</p></article></div></div></section>
+<section id="ecras"><div class="wrap">
+<p class="eyebrow">Ecrãs</p><h2>A aplicação por dentro</h2>
+<div class="tabs" role="tablist" aria-label="Ecrãs da aplicação"><button type="button" role="tab" id="tab-posicoes" aria-controls="ecra-posicoes" aria-selected="true" tabindex="0">Posições</button><button type="button" role="tab" id="tab-rentabilidade" aria-controls="ecra-rentabilidade" aria-selected="false" tabindex="-1">Rentabilidade</button><button type="button" role="tab" id="tab-impostos" aria-controls="ecra-impostos" aria-selected="false" tabindex="-1">Impostos</button><button type="button" role="tab" id="tab-transacoes" aria-controls="ecra-transacoes" aria-selected="false" tabindex="-1">Transações</button><button type="button" role="tab" id="tab-assistente" aria-controls="ecra-assistente" aria-selected="false" tabindex="-1">Assistente</button></div>
+<figure class="panel" role="tabpanel" id="ecra-posicoes" aria-labelledby="tab-posicoes">
+<figcaption><h3>Onde está o teu dinheiro</h3><p>O saldo da conta, o peso de cada ativo e o custo médio, sem uma única fórmula.</p></figcaption>
+<a class="frame" href="img/pc-posicoes.webp"><span class="bar"><i></i><i></i><i></i></span><img src="img/pc-posicoes.webp" width="2040" height="1290" alt="Ecrã Posições com o saldo, um gráfico circular do peso de cada ativo e a lista de posições" loading="lazy"></a></figure><figure class="panel" role="tabpanel" id="ecra-rentabilidade" aria-labelledby="tab-rentabilidade">
+<figcaption><h3>Quanto ganhaste a sério</h3><p>Resultado real, valor atual, dividendos, ganhos com vendas e o que sobra depois do IRS.</p></figcaption>
+<a class="frame" href="img/pc-rentabilidade.webp"><span class="bar"><i></i><i></i><i></i></span><img src="img/pc-rentabilidade.webp" width="2040" height="1290" alt="Ecrã Rentabilidade com cartões de resultado real, valor das posições e dinheiro investido" loading="lazy"></a></figure><figure class="panel" role="tabpanel" id="ecra-impostos" aria-labelledby="tab-impostos">
+<figcaption><h3>O IRS sem surpresas</h3><p>Vê o imposto do ano e testa vendas antes de 31 de dezembro. É uma simulação, não substitui a declaração.</p></figcaption>
+<a class="frame" href="img/pc-impostos.webp"><span class="bar"><i></i><i></i><i></i></span><img src="img/pc-impostos.webp" width="2040" height="1290" alt="Ecrã Impostos com o lucro, o imposto estimado e a simulação de vendas" loading="lazy"></a></figure><figure class="panel" role="tabpanel" id="ecra-transacoes" aria-labelledby="tab-transacoes">
+<figcaption><h3>Cada linha, rastreável</h3><p>Filtra por corretora, tipo, ativo ou data. Cada registo diz se foi importado ou escrito à mão.</p></figcaption>
+<a class="frame" href="img/pc-transacoes.webp"><span class="bar"><i></i><i></i><i></i></span><img src="img/pc-transacoes.webp" width="2040" height="1290" alt="Ecrã Transações com filtros e a tabela de movimentos" loading="lazy"></a></figure><figure class="panel" role="tabpanel" id="ecra-assistente" aria-labelledby="tab-assistente">
+<figcaption><h3>As notícias que interessam</h3><p>Um relatório curto sobre o que tens em carteira, com as fontes e as próximas datas.</p></figcaption>
+<a class="frame" href="img/pc-assistente.webp"><span class="bar"><i></i><i></i><i></i></span><img src="img/pc-assistente.webp" width="2040" height="1290" alt="Ecrã Assistente com o resumo e as notícias por ativo" loading="lazy"></a></figure></div></section>
+<section id="telemovel"><div class="wrap">
+<p class="eyebrow">Telemóvel</p><h2>A carteira no bolso</h2>
+<div class="phones"><figure class="phone reveal"><img src="img/tel-posicoes.webp" width="780" height="1560" alt="Posições no telemóvel" loading="lazy"><figcaption>Posições</figcaption></figure><figure class="phone reveal"><img src="img/tel-rentabilidade.webp" width="780" height="1560" alt="Rentabilidade no telemóvel" loading="lazy"><figcaption>Rentabilidade</figcaption></figure><figure class="phone reveal"><img src="img/tel-impostos.webp" width="780" height="1560" alt="Impostos no telemóvel" loading="lazy"><figcaption>Impostos</figcaption></figure><figure class="phone reveal"><img src="img/tel-assistente.webp" width="780" height="1560" alt="Assistente no telemóvel" loading="lazy"><figcaption>Assistente</figcaption></figure></div></div></section>
+<section id="privacidade"><div class="wrap">
+<div class="privacy reveal"><p class="eyebrow">Privacidade</p><h2>Sem nuvem de terceiros a guardar a tua carteira</h2>
+<ul>
+<li><strong>A base de dados fica contigo.</strong> A aplicação corre em Docker, em casa ou num servidor teu.</li>
+<li><strong>Para as cotações</strong> segue só o ISIN ou o código de cada ativo, nunca quantidades nem valores.</li>
+<li><strong>A IA é opcional.</strong> O Assistente usa o modelo que escolheres e não envia euros nem contas. Um agente ligado por MCP vê o que consultar.</li>
+</ul>
+<p class="stack">FastAPI · PostgreSQL · React · Docker · MCP</p></div></div></section>
+</main>
+<footer><div class="wrap"><p class="brand"><img src="favicon.svg" width="30" height="30" alt="">MyGuito</p>
+<p>Projeto pessoal. A simulação de impostos e o Assistente não são aconselhamento fiscal nem financeiro. Sem qualquer ligação à Trade Republic.</p></div></footer>
+</body>
+</html>
